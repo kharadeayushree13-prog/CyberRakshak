@@ -1,0 +1,486 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: #f4f6ff;
+    overflow-x: hidden;
+}
+
+/* ===== NAVIGATION ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #0b1020;
+    border-bottom: 1px solid #ffffff12;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+}
+
+.logo span,
+.section-heading h2 span {
+    color: #5ce1ff;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #c5cbe0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #5ce1ff;
+}
+
+.nav-btn {
+    color: #07101e;
+    background: #5ce1ff;
+    padding: 11px 19px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* ===== HERO ===== */
+.hero {
+    min-height: 560px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background:
+        radial-gradient(ellipse at 80% 50%, #173b7440, transparent 45%),
+        linear-gradient(120deg, #080d1b, #10172e);
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.tag {
+    display: inline-block;
+    color: #65e6ff;
+    background: #5ce1ff12;
+    border: 1px solid #5ce1ff40;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.13;
+    margin: 28px 0 22px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #5ce1ff, #9c8aff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #aeb8d0;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: linear-gradient(100deg, #5ce1ff, #8e8aff);
+    color: #07101e;
+    padding: 15px 24px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #5ce1ff40;
+}
+
+.secondary-btn {
+    display: inline-block;
+    color: white;
+    border: 1px solid #ffffff35;
+    padding: 15px 24px;
+    border-radius: 9px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    border-color: #5ce1ff;
+    color: #5ce1ff;
+}
+
+.hero-note {
+    margin-top: 30px;
+    color: #aeb8d0;
+    font-size: 13px;
+}
+
+.hero-note span {
+    color: #5ce1ff;
+    margin-right: 7px;
+}
+
+/* ===== HERO VISUAL ===== */
+.hero-visual {
+    width: 340px;
+    height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.glow-circle {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: #4169e120;
+    border: 1px solid #5ce1ff40;
+    box-shadow: 0 0 70px #4169e140;
+}
+
+.shield {
+    position: relative;
+    font-size: 145px;
+    filter: drop-shadow(0 0 25px #5ce1ff80);
+    animation: float 3s ease-in-out infinite;
+}
+
+.floating-card {
+    position: absolute;
+    background: #151e35;
+    border: 1px solid #5ce1ff40;
+    padding: 13px 17px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 8px 30px #00000050;
+}
+
+.card-one {
+    top: 40px;
+    right: -15px;
+}
+
+.card-two {
+    bottom: 45px;
+    left: -10px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-14px);
+    }
+}
+
+/* ===== STATISTICS ===== */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 35px 8%;
+    background: #10172a;
+    border-top: 1px solid #ffffff12;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.stats div {
+    text-align: center;
+    padding: 15px;
+    border-right: 1px solid #ffffff15;
+}
+
+.stats div:last-child {
+    border-right: none;
+}
+
+.stats h2 {
+    color: #5ce1ff;
+    font-size: 32px;
+}
+
+.stats p {
+    color: #aeb8d0;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* ===== THREATS ===== */
+.threats {
+    padding: 85px 7%;
+    text-align: center;
+    background: #080d1b;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 22px 0 15px;
+}
+
+.section-heading p {
+    color: #aeb8d0;
+    line-height: 1.8;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.threat-card {
+    text-align: left;
+    display: block;
+    background: linear-gradient(145deg, #151f36, #10172a);
+    border: 1px solid #ffffff15;
+    border-radius: 16px;
+    padding: 28px 22px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.threat-card:hover {
+    transform: translateY(-9px);
+    border-color: #5ce1ff90;
+    box-shadow: 0 12px 35px #5ce1ff15;
+}
+
+.card-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #5ce1ff15;
+    border-radius: 13px;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.card-number {
+    color: #5ce1ff;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.threat-card h3 {
+    font-size: 19px;
+    margin: 15px 0 12px;
+}
+
+.threat-card p {
+    color: #aeb8d0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.card-link {
+    display: inline-block;
+    color: #5ce1ff;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 22px;
+}
+
+/* ===== QUIZ ===== */
+.quiz-section {
+    margin: 20px 7% 80px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background:
+        radial-gradient(circle at 85% 50%, #8e8aff30, transparent 35%),
+        linear-gradient(110deg, #17264b, #251b53);
+    border: 1px solid #8e8aff40;
+    border-radius: 20px;
+}
+
+.quiz-content {
+    max-width: 600px;
+}
+
+.quiz-section h2 {
+    font-size: 34px;
+    margin-top: 22px;
+}
+
+.quiz-section p {
+    color: #c2c9df;
+    line-height: 1.8;
+    margin: 18px 0 28px;
+}
+
+.quiz-icon {
+    font-size: 100px;
+    filter: drop-shadow(0 0 25px #8e8aff80);
+}
+
+/* ===== ABOUT ===== */
+.about-section {
+    text-align: center;
+    padding: 75px 10%;
+    background: #10172a;
+    border-top: 1px solid #ffffff12;
+}
+
+.about-section h2 {
+    font-size: 32px;
+    margin: 23px 0;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: auto;
+    color: #aeb8d0;
+    line-height: 1.9;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #080d1b;
+    text-align: center;
+    padding: 35px 20px;
+    line-height: 2;
+    border-top: 1px solid #ffffff15;
+}
+
+footer h3 {
+    font-size: 23px;
+}
+
+footer p {
+    color: #929db8;
+    font-size: 13px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1050px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-visual {
+        width: 280px;
+    }
+}
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        height: 280px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats div:nth-child(2) {
+        border-right: none;
+    }
+
+    .quiz-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .quiz-icon {
+        font-size: 75px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .section-heading h2,
+    .quiz-section h2 {
+        font-size: 27px;
+    }
+
+    .hero-visual {
+        transform: scale(0.85);
+        margin: -15px 0;
+    }
+}

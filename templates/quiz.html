@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cyber Safety Quiz | CyberRakshak</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🛡️ CyberRakshak</div>
+
+    <nav>
+        <a href="/">Home</a>
+    </nav>
+</header>
+
+<section class="threats">
+
+    <h1>🧠 Cyber Safety Quiz</h1>
+
+    <p class="section-text">
+        Test your knowledge and become a cyber safety champion!
+    </p>
+
+    <!-- Question 1 -->
+    <div class="threat-card">
+        <h3>Question 1</h3>
+        <p>Someone calls asking for your OTP. What should you do?</p>
+
+        <label><input type="radio" name="q1" value="a"> Share it</label><br>
+        <label><input type="radio" name="q1" value="b"> Never share it</label><br>
+        <label><input type="radio" name="q1" value="c"> Send it by message</label>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="threat-card">
+        <h3>Question 2</h3>
+        <p>What should you do with a suspicious link?</p>
+
+        <label><input type="radio" name="q2" value="a"> Click it</label><br>
+        <label><input type="radio" name="q2" value="b"> Forward it</label><br>
+        <label><input type="radio" name="q2" value="c"> Avoid clicking it</label>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="threat-card">
+        <h3>Question 3</h3>
+        <p>What is a fake social media profile?</p>
+
+        <label><input type="radio" name="q3" value="a"> An account pretending to be someone else</label><br>
+        <label><input type="radio" name="q3" value="b"> An official account</label><br>
+        <label><input type="radio" name="q3" value="c"> A private account</label>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="threat-card">
+        <h3>Question 4</h3>
+        <p>What should you do if you receive an urgent money request from a family member?</p>
+
+        <label><input type="radio" name="q4" value="a"> Send money immediately</label><br>
+        <label><input type="radio" name="q4" value="b"> Verify by calling them back</label><br>
+        <label><input type="radio" name="q4" value="c"> Ignore all family calls</label>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="threat-card">
+        <h3>Question 5</h3>
+        <p>What is the safest way to protect your online account?</p>
+
+        <label><input type="radio" name="q5" value="a"> Use the same password everywhere</label><br>
+        <label><input type="radio" name="q5" value="b"> Share your password with friends</label><br>
+        <label><input type="radio" name="q5" value="c"> Use a strong unique password</label>
+    </div>
+
+    <!-- Submit Button -->
+    <button onclick="checkQuiz()">Submit Answers</button>
+
+    <!-- Score Display -->
+    <h2 id="result"></h2>
+
+    <a href="/" class="hero-btn">← Back to Home</a>
+
+</section>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

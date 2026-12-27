@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberRakshak | Cyber Safety Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">🛡️ CyberRakshak<span>.</span></div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="#threats">Threats</a>
+        <a href="/quiz">Safety Quiz</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <a href="#threats" class="nav-btn">Get Protected ↗️</a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">● YOUR DIGITAL SAFETY MATTERS</span>
+
+        <h1>
+            Protect Your<br>
+            <span>Digital Identity.</span>
+        </h1>
+
+        <p>
+            The internet connects us, but it also exposes us to hidden
+            digital threats. Learn to recognise cyber fraud, protect
+            your identity and stay one step ahead.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#threats" class="hero-btn">Explore Threats →</a>
+            <a href="/quiz" class="secondary-btn">Take the Quiz ↗️</a>
+        </div>
+
+        <div class="hero-note">
+            <span>✓</span> Learn. Recognise. Protect.
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="glow-circle"></div>
+        <div class="shield">🛡️</div>
+        <div class="floating-card card-one">🔒 Digital Protection</div>
+        <div class="floating-card card-two">✓ Stay Alert</div>
+    </div>
+</section>
+
+<section class="stats">
+    <div>
+        <h2>04</h2>
+        <p>Threat Categories</p>
+    </div>
+
+    <div>
+        <h2>01</h2>
+        <p>Safety Quiz</p>
+    </div>
+
+    <div>
+        <h2>24/7</h2>
+        <p>Stay Alert</p>
+    </div>
+
+    <div>
+        <h2>100%</h2>
+        <p>Awareness Focus</p>
+    </div>
+</section>
+
+<section class="threats" id="threats">
+    <div class="section-heading">
+        <span class="tag">UNDERSTAND THE RISKS</span>
+        <h2>Explore Cyber Threats<span>.</span></h2>
+        <p>
+            Discover how common digital fraud works and learn
+            simple ways to protect yourself.
+        </p>
+    </div>
+
+    <div class="card-container">
+
+        <a href="/voice-cloning" class="threat-card">
+            <div class="card-icon">🎙️</div>
+            <span class="card-number">01 / VOICE SECURITY</span>
+            <h3>Voice Cloning Fraud</h3>
+            <p>Recognise suspicious calls that imitate familiar voices.</p>
+            <span class="card-link">Explore Topic →</span>
+        </a>
+
+        <a href="/face-identity" class="threat-card">
+            <div class="card-icon">🪪</div>
+            <span class="card-number">02 / IDENTITY SECURITY</span>
+            <h3>Face Identity Misuse</h3>
+            <p>Understand the misuse of facial images and digital identity.</p>
+            <span class="card-link">Explore Topic →</span>
+        </a>
+
+        <a href="/phishing" class="threat-card">
+            <div class="card-icon">✉️</div>
+            <span class="card-number">03 / MESSAGE SECURITY</span>
+            <h3>Phishing Messages</h3>
+            <p>Spot suspicious messages, misleading links and online traps.</p>
+            <span class="card-link">Explore Topic →</span>
+        </a>
+
+        <a href="/social-media-theft" class="threat-card">
+            <div class="card-icon">👤</div>
+            <span class="card-number">04 / ACCOUNT SECURITY</span>
+            <h3>Social Media Identity Theft</h3>
+            <p>Learn to recognise fake profiles and protect your accounts.</p>
+            <span class="card-link">Explore Topic →</span>
+        </a>
+
+    </div>
+</section>
+
+<section class="quiz-section" id="quiz">
+    <div class="quiz-content">
+        <span class="tag">TEST YOUR KNOWLEDGE</span>
+        <h2>Think You Are Cyber Safe?</h2>
+        <p>
+            Put your cyber awareness to the test.
+            Answer questions and discover how well you recognise online threats.
+        </p>
+        <a href="/quiz" class="hero-btn">Start Safety Quiz →</a>
+    </div>
+    <div class="quiz-icon">⚡</div>
+</section>
+
+<section class="about-section" id="about">
+    <span class="tag">OUR MISSION</span>
+    <h2>Awareness Is Your Best Defence.</h2>
+    <p>
+        CyberRakshak is a cyber-awareness project created to help
+        people understand digital threats, identify suspicious online
+        activities and practise safer internet habits.
+    </p>
+</section>
+
+<footer>
+    <h3>🛡️ CyberRakshak.</h3>
+    <p>Think Smart. Stay Alert. Stay Secure.</p>
+    <p>© 2026 CyberRakshak | Cyber Awareness Project</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
